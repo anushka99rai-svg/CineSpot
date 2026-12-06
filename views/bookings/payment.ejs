@@ -1,0 +1,83 @@
+<% layout('layouts/boilerplate') -%>
+<% block('head').append('<link rel="stylesheet" href="/css/booking-flow.css">') %>
+
+<div class="container">
+    <ol class="steps">
+        <li class="done"><span>1</span>Movie</li>
+        <li class="done"><span>2</span>Show</li>
+        <li class="done"><span>3</span>Seats</li>
+        <li class="current"><span>4</span>Payment</li>
+        <li class=""><span>5</span>Ticket</li>
+    </ol>
+    <div id="flowError"></div>
+    <div class="flow-layout" id="flowLayout">
+        <div class="flow-main">
+            <div class="flow-card">
+                <h2><i class="fa-solid fa-credit-card"></i> Payment Method</h2>
+                <div class="demo-banner"><i class="fa-solid fa-triangle-exclamation"></i> Simulated payment — no real money is charged. Do not enter real card or bank details.</div>
+                <div class="tabs pay-methods" id="payTabs">
+                    <button class="tab active" data-m="UPI" type="button">UPI</button>
+                    <button class="tab" data-m="Card" type="button">Debit / Credit Card</button>
+                    <button class="tab" data-m="Net Banking" type="button">Net Banking</button>
+                </div>
+                <form id="payForm" novalidate>
+                    <div class="pay-panel" data-panel="UPI">
+                        <div class="field">
+                            <label for="upiId">UPI ID</label>
+                            <input id="upiId" placeholder="name@bank">
+                            <small class="error-msg"></small>
+                        </div>
+                    </div>
+                    <div class="pay-panel" data-panel="Card" hidden>
+                        <div class="form-grid">
+                            <div class="field full">
+                                <label for="cardName">Name on card</label>
+                                <input id="cardName" placeholder="Card holder name">
+                                <small class="error-msg"></small>
+                            </div>
+                            <div class="field full">
+                                <label for="cardNo">Card number</label>
+                                <input id="cardNo" inputmode="numeric" maxlength="19" placeholder="1234 5678 9012 3456">
+                                <small class="error-msg"></small>
+                            </div>
+                            <div class="field">
+                                <label for="cardExp">Expiry (MM/YY)</label>
+                                <input id="cardExp" maxlength="5" placeholder="MM/YY">
+                                <small class="error-msg"></small>
+                            </div>
+                            <div class="field">
+                                <label for="cardCvv">CVV</label>
+                                <input id="cardCvv" type="password" inputmode="numeric" maxlength="3" placeholder="•••">
+                                <small class="error-msg"></small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pay-panel" data-panel="Net Banking" hidden>
+                        <div class="field">
+                            <label for="bank">Select bank</label>
+                            <select id="bank">
+                                <option value="">Choose your bank</option>
+                                <option>State Bank of India</option>
+                                <option>HDFC Bank</option>
+                                <option>ICICI Bank</option>
+                                <option>Axis Bank</option>
+                                <option>Punjab National Bank</option>
+                            </select>
+                            <small class="error-msg"></small>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-lg btn-block" type="submit" id="payBtn">Pay Now</button>
+                </form>
+            </div>
+        </div>
+        <aside class="summary-box">
+            <h2>Order Summary</h2>
+            <div id="summaryBox"></div>
+        </aside>
+    </div>
+</div>
+<div class="overlay" id="payOverlay" hidden>
+    <div class="overlay-box" id="payOverlayBox"></div>
+</div>
+
+<% block('scripts').append('<script src="/js/payment.js"></script>') %>

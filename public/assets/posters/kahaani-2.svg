@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="gBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c120d"/>
+      <stop offset="100%" stop-color="#0a0706"/>
+    </linearGradient>
+    <radialGradient id="gGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#d46327" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0a0706" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0706" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0a0706" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#gBg)"/>
+  <rect x="16" y="16" width="368" height="568" rx="12" fill="none" stroke="#e89b3c" stroke-opacity="0.22" stroke-width="1.5"/>
+  
+            <ellipse cx="200" cy="235" rx="130" ry="130" fill="url(#gGlow)" opacity="0.55"/>
+            <rect x="65" y="135" width="8" height="220" fill="#2a1d17"/>
+            <circle cx="69" cy="130" r="14" fill="#f6c267" opacity="0.85"/>
+            <circle cx="69" cy="130" r="42" fill="#f6c267" opacity="0.16"/>
+            <path d="M180 355 L195 255 Q200 225 215 255 L228 355 Z" fill="#0d0908"/>
+            <circle cx="203" cy="218" r="16" fill="#0d0908"/>
+            <path d="M225 280 L250 355" stroke="#0d0908" stroke-width="9" stroke-linecap="round"/>
+            <path d="M40 355 Q200 335 360 355 L360 380 L40 380 Z" fill="#090605"/>
+            <ellipse cx="200" cy="340" rx="145" ry="18" fill="#e89b3c" opacity="0.12"/>
+        
+  <rect x="0" y="340" width="400" height="260" fill="url(#gFade)"/>
+  <text x="200" y="408" text-anchor="middle" fill="#e89b3c" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="11" letter-spacing="3">MYSTERY · THRILLER · 2016</text>
+  <text x="200" y="468" text-anchor="middle" fill="#f2f6f4" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="34" letter-spacing="2">KAHAANI 2</text>
+  <line x1="145" y1="514" x2="255" y2="514" stroke="#e89b3c" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="200" y="538" text-anchor="middle" fill="#a8b8b0" font-family="Poppins, Arial, sans-serif" font-weight="500" font-size="11" letter-spacing="2.2">A FILM BY SUJOY GHOSH</text>
+</svg>

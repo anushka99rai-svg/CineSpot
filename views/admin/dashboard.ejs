@@ -1,0 +1,44 @@
+<% layout('layouts/boilerplate') -%>
+<% block('head').append('<link rel="stylesheet" href="/css/auth.css"><link rel="stylesheet" href="/css/booking-flow.css"><link rel="stylesheet" href="/css/profile.css"><link rel="stylesheet" href="/css/admin.css">') %>
+
+<div class="admin-gate" id="adminGate" hidden>
+    <div class="auth-card" style="width:min(420px,100%);background:var(--bg-card);border:1px solid var(--border-color);border-radius:20px;padding:32px">
+        <a class="logo" href="/"><i class="fa-solid fa-clapperboard"></i><span>Cine<b>Spot</b></span></a>
+        <h1 style="font-size:1.4rem;margin:18px 0 4px">Admin Dashboard</h1>
+        <p style="color:var(--text-secondary);font-size:.88rem;margin-bottom:20px">Sign in with your admin credentials to manage CineSpot.</p>
+        <div class="alert error" id="gateErr" hidden></div>
+        <form id="gateForm">
+            <div class="field"><label for="adUser">Username</label><input id="adUser" value="admin"></div>
+            <div class="field"><label for="adPass">Password</label><input id="adPass" type="password" placeholder="admin123"></div>
+            <button class="btn btn-primary btn-block" type="submit">Enter Dashboard</button>
+        </form>
+        <p class="hint" style="margin-top:14px">Demo credentials: admin / admin123</p>
+    </div>
+</div>
+
+<div class="admin-layout" id="adminApp" hidden>
+    <aside class="sidebar" id="sidebar">
+        <a class="logo" href="/"><i class="fa-solid fa-clapperboard"></i><span>Cine<b>Spot</b></span></a>
+        <div id="sideNav"></div>
+        <div class="side-bottom">
+            <a class="btn btn-sm" href="/"><i class="fa-solid fa-globe"></i> View Website</a>
+            <button class="btn btn-sm" id="resetData"><i class="fa-solid fa-rotate-left"></i> Reset Demo Data</button>
+            <button class="btn btn-danger btn-sm" id="adminLogout"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</button>
+        </div>
+    </aside>
+    <section class="admin-main">
+        <div class="admin-top">
+            <div style="display:flex;gap:12px;align-items:center">
+                <button class="icon-btn menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+                <div>
+                    <h1 id="viewTitle"></h1>
+                    <p id="viewSub"></p>
+                </div>
+            </div>
+            <div id="viewAction"></div>
+        </div>
+        <div id="adminView"></div>
+    </section>
+</div>
+
+<% block('scripts').append('<script src="/js/admin.js"></script>') %>

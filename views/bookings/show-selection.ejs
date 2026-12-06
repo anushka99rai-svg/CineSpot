@@ -1,0 +1,36 @@
+<% layout('layouts/boilerplate') -%>
+<% block('head').append('<link rel="stylesheet" href="/css/booking-flow.css">') %>
+
+<div class="container">
+    <ol class="steps">
+        <li class="done"><span>1</span>Movie</li>
+        <li class="current"><span>2</span>Show</li>
+        <li class=""><span>3</span>Seats</li>
+        <li class=""><span>4</span>Payment</li>
+        <li class=""><span>5</span>Ticket</li>
+    </ol>
+    <div id="flowError"></div>
+    <div class="flow-layout" id="flowLayout">
+        <div class="flow-main">
+            <div class="flow-card">
+                <h2><i class="fa-solid fa-building"></i> Choose Theatre</h2>
+                <div class="option-grid" id="theatreList"></div>
+            </div>
+            <div class="flow-card">
+                <h2><i class="fa-regular fa-calendar"></i> Choose Date</h2>
+                <div class="date-row" id="dateList"></div>
+            </div>
+            <div class="flow-card">
+                <h2><i class="fa-regular fa-clock"></i> Choose Showtime</h2>
+                <div class="time-row" id="timeList"></div>
+            </div>
+        </div>
+        <aside class="summary-box">
+            <h2>Booking Summary</h2>
+            <div id="summaryBox"></div>
+            <button class="btn btn-primary btn-block" id="continueBtn" disabled>Continue to Seats <i class="fa-solid fa-arrow-right"></i></button>
+        </aside>
+    </div>
+</div>
+
+<% block('scripts').append('<script src="/js/show-selection.js"></script>') %>

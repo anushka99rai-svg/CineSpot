@@ -1,0 +1,38 @@
+<header id="site-header" class="site-header">
+    <div class="container nav-inner">
+        <a class="logo" href="/"><i class="fa-solid fa-clapperboard"></i><span>Cine<b>Spot</b></span></a>
+        <nav class="nav-links" id="navLinks" aria-label="Main">
+            <a href="/" class="<%= nav === 'home' ? 'active' : '' %>">Home</a>
+            <a href="/movies" class="<%= nav === 'movies' ? 'active' : '' %>">Movies</a>
+            <a href="/bookings" class="<%= nav === 'bookings' ? 'active' : '' %>">My Bookings</a>
+            <a href="/profile" class="<%= nav === 'profile' ? 'active' : '' %>">My Profile</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="icon-btn" id="searchToggle" aria-label="Search movies"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <% if (currUser) { %>
+                <div class="user-menu">
+                    <button class="avatar-btn" id="userBtn" aria-label="Account menu"><%= currUser.name.trim().charAt(0).toUpperCase() %></button>
+                    <div class="dropdown" id="userDrop" hidden>
+                        <div class="dd-head">
+                            <strong><%= currUser.name %></strong>
+                            <small><%= currUser.email %></small>
+                        </div>
+                        <a href="/profile"><i class="fa-regular fa-user"></i> My Profile</a>
+                        <a href="/bookings"><i class="fa-solid fa-ticket"></i> My Bookings</a>
+                        <button id="logoutBtn" type="button"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</button>
+                    </div>
+                </div>
+            <% } else { %>
+                <a class="btn btn-primary btn-sm" href="/auth">Sign In / Sign Up</a>
+            <% } %>
+            <button class="icon-btn nav-burger" id="navBurger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </div>
+    <form class="search-bar" id="searchBar" hidden>
+        <div class="container">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" id="globalSearch" placeholder="Search movies by name…" aria-label="Search movies">
+            <button class="btn btn-primary btn-sm" type="submit">Search</button>
+        </div>
+    </form>
+</header>

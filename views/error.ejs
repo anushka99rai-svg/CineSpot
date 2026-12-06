@@ -1,0 +1,10 @@
+<% layout('layouts/boilerplate') -%>
+
+<div class="container section">
+    <div class="empty-state">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        <h3>Error <%= statusCode %></h3>
+        <p><%= message %></p>
+        <a class="btn btn-primary" href="/">Back to Home</a>
+    </div>
+</div>

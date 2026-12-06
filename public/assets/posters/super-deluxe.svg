@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="gBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#31122a"/>
+      <stop offset="100%" stop-color="#0d0914"/>
+    </linearGradient>
+    <radialGradient id="gGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#8a2be2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0d0914" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d0914" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0d0914" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#gBg)"/>
+  <rect x="16" y="16" width="368" height="568" rx="12" fill="none" stroke="#f25c93" stroke-opacity="0.22" stroke-width="1.5"/>
+  
+            <circle cx="200" cy="215" r="120" fill="url(#gGlow)" opacity="0.5"/>
+            <rect x="85" y="135" width="105" height="105" rx="8" fill="#1b0d24" stroke="#f25c93" stroke-width="2.5"/>
+            <rect x="210" y="135" width="105" height="105" rx="8" fill="#101f24" stroke="#4eaa83" stroke-width="2.5"/>
+            <rect x="85" y="255" width="105" height="105" rx="8" fill="#241c0d" stroke="#f5c451" stroke-width="2.5"/>
+            <rect x="210" y="255" width="105" height="105" rx="8" fill="#121426" stroke="#68a8ff" stroke-width="2.5"/>
+            <circle cx="137" cy="187" r="24" fill="#f25c93" opacity="0.8"/>
+            <polygon points="262,158 290,212 234,212" fill="#4eaa83" opacity="0.8"/>
+            <rect x="115" y="285" width="44" height="44" transform="rotate(45 137 307)" fill="#f5c451" opacity="0.8"/>
+            <circle cx="262" cy="307" r="22" fill="none" stroke="#68a8ff" stroke-width="5"/>
+        
+  <rect x="0" y="340" width="400" height="260" fill="url(#gFade)"/>
+  <text x="200" y="408" text-anchor="middle" fill="#f25c93" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="11" letter-spacing="3">CRIME · DRAMA · 2019</text>
+  <text x="200" y="468" text-anchor="middle" fill="#f2f6f4" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="34" letter-spacing="2">SUPER DELUXE</text>
+  <line x1="145" y1="514" x2="255" y2="514" stroke="#f25c93" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="200" y="538" text-anchor="middle" fill="#a8b8b0" font-family="Poppins, Arial, sans-serif" font-weight="500" font-size="11" letter-spacing="2.2">A FILM BY THIAGARAJAN KUMARARAJA</text>
+</svg>

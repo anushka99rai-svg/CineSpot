@@ -1,0 +1,12 @@
+<% layout('layouts/boilerplate') -%>
+<% block('head').append('<link rel="stylesheet" href="/css/movie-details.css">') %>
+
+<div id="detailsRoot" data-movie-id="<%= movieId || '' %>"></div>
+<section class="section" id="relatedSection" hidden>
+    <div class="container">
+        <div class="section-head"><div><h2>You May Also Like</h2></div></div>
+        <div class="movie-grid" id="relatedGrid"></div>
+    </div>
+</section>
+
+<% block('scripts').append('<script src="/js/movie-details.js"></script>') %>

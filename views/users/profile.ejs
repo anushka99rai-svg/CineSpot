@@ -1,0 +1,50 @@
+<% layout('layouts/boilerplate') -%>
+<% block('head').append('<link rel="stylesheet" href="/css/profile.css">') %>
+
+<div class="page-banner">
+    <div class="container">
+        <span class="eyebrow">Account</span>
+        <h1>My Profile</h1>
+        <p>Manage your details and see your activity.</p>
+    </div>
+</div>
+<div class="container profile-layout">
+    <div class="panel">
+        <div class="profile-avatar" id="pAvatar"></div>
+        <h2 class="profile-name" id="pName"></h2>
+        <p class="profile-sub" id="pEmail"></p>
+        <form id="profileForm" novalidate>
+            <div class="field">
+                <label for="pfName">Full name</label>
+                <input id="pfName" readonly>
+                <small class="error-msg"></small>
+            </div>
+            <div class="field">
+                <label for="pfEmail">Email</label>
+                <input id="pfEmail" readonly>
+            </div>
+            <div class="field">
+                <label for="pfPhone">Phone number</label>
+                <input id="pfPhone" readonly>
+                <small class="error-msg"></small>
+            </div>
+            <div class="form-actions">
+                <button type="button" class="btn btn-outline" id="editBtn"><i class="fa-solid fa-pen"></i> Edit Profile</button>
+                <button type="submit" class="btn btn-primary" id="saveBtn" hidden>Save Changes</button>
+                <button type="button" class="btn" id="cancelBtn" hidden>Cancel</button>
+            </div>
+        </form>
+        <div style="height:16px"></div>
+        <button class="btn btn-danger btn-block" id="logoutBtn2"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</button>
+    </div>
+    <div>
+        <div class="stat-row" id="statRow"></div>
+        <div class="panel">
+            <h2>Recent Bookings</h2>
+            <div id="recentList"></div>
+        </div>
+    </div>
+</div>
+<div style="height:30px"></div>
+
+<% block('scripts').append('<script src="/js/profile.js"></script>') %>

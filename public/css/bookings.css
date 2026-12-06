@@ -1,0 +1,10 @@
+.booking-list { display: grid; gap: 18px; padding: 36px 0 70px; }
+.booking-card { display: grid; grid-template-columns: 110px 1fr auto; gap: 22px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-medium); padding: 16px; align-items: center; transition: .2s; }
+.booking-card:hover { border-color: var(--accent-primary); }
+.bk-poster { border-radius: var(--radius-small); overflow: hidden; aspect-ratio: 2/3; }
+.bk-title { font-size: 1.15rem; font-weight: 600; margin-bottom: 4px; }
+.bk-id { font-size: .8rem; color: var(--accent-gold); letter-spacing: .06em; margin-bottom: 10px; }
+.bk-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 24px; font-size: .86rem; color: var(--text-secondary); }
+.bk-meta b { color: var(--text-primary); font-weight: 500; }
+.bk-side { text-align: right; display: flex; flex-direction: column; gap: 12px; align-items: flex-end; }
+.bk-amount { font-size: 1.3rem; font-weight: 600; }

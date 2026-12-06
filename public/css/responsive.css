@@ -1,0 +1,35 @@
+@media (max-width: 1100px) {
+    .movie-grid { grid-template-columns: repeat(3, 1fr); }
+    .filter-bar { grid-template-columns: 1fr 1fr 1fr; } .filter-bar .search-field { grid-column: 1 / -1; }
+    .feature-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero-grid { grid-template-columns: 1fr; }
+    .flow-layout { grid-template-columns: 1fr; } .summary-box { position: static; }
+    .stat-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 860px) {
+    :root { --section-spacing: 56px; }
+    .nav-burger { display: grid; }
+    .nav-links { position: absolute; top: 68px; left: 0; right: 0; flex-direction: column; background: var(--bg-secondary); border-bottom: 1px solid var(--border-color); padding: 10px 4%; display: none; }
+    .nav-links.open { display: flex; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .details-grid { grid-template-columns: 1fr; } .details-poster { max-width: 260px; }
+    .profile-layout { grid-template-columns: 1fr; }
+    .admin-layout { grid-template-columns: 1fr; }
+    .sidebar { position: fixed; z-index: 300; width: 250px; left: -260px; transition: .25s; } .sidebar.open { left: 0; box-shadow: 0 0 0 100vmax rgba(0, 0, 0, .55); }
+    .menu-toggle { display: inline-grid; } .admin-main { padding: 22px 16px 50px; }
+    .two-col { grid-template-columns: 1fr; }
+    .ticket { grid-template-columns: 1fr; } .ticket-stub { border-left: 0; border-top: 2px dashed var(--border-color); } .ticket-stub::before, .ticket-stub::after { display: none; }
+}
+@media (max-width: 640px) {
+    .movie-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .movie-info { padding: 12px; } .card-actions .btn { padding: 7px 8px; font-size: .75rem; }
+    .hero { padding: 44px 0 40px; } .hero-featured { grid-template-columns: 110px 1fr; gap: 14px; } .hero-stats { gap: 22px; }
+    .feature-grid, .option-grid, .form-grid, .stat-grid { grid-template-columns: 1fr; }
+    .filter-bar { grid-template-columns: 1fr 1fr; }
+    .booking-card { grid-template-columns: 80px 1fr; } .bk-side { grid-column: 1 / -1; flex-direction: row; justify-content: space-between; align-items: center; } .bk-meta { grid-template-columns: 1fr; }
+    .stat-row { grid-template-columns: 1fr; }
+    .seat { width: 31px; height: 31px; font-size: .64rem; } .seat-row { gap: 5px; } .aisle { width: 8px; }
+    .ticket-body { grid-template-columns: 80px 1fr; } .ticket-grid { grid-template-columns: 1fr 1fr; }
+    .auth-card { padding: 24px 18px; } .footer-grid { grid-template-columns: 1fr; }
+    .info-list { grid-template-columns: 1fr; } .overlay-box { padding: 28px 22px; }
+}

@@ -1,0 +1,11 @@
+.auth-page { min-height: calc(100vh - 68px); display: grid; place-items: center; padding: 40px 16px; background: radial-gradient(700px 400px at 50% 0%, rgba(78, 170, 131, .15), transparent 70%); }
+.auth-card { width: min(460px, 100%); background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-large); padding: 34px; box-shadow: 0 24px 60px var(--shadow-color); }
+.auth-card h1 { font-size: 1.5rem; margin: 22px 0 4px; }
+.auth-card .sub { color: var(--text-secondary); font-size: .88rem; margin-bottom: 22px; }
+.pw-wrap { position: relative; }
+.pw-wrap input { padding-right: 44px; }
+.pw-toggle { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); background: none; border: 0; padding: 8px 10px; color: var(--text-muted); }
+.pw-toggle:hover { color: var(--accent-primary); }
+.demo-note { margin-top: 22px; padding: 14px; border: 1px dashed var(--accent-gold); border-radius: var(--radius-medium); font-size: .8rem; color: var(--text-secondary); }
+.demo-note strong { color: var(--accent-gold); }
+.demo-note button { margin-top: 10px; }

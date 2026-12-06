@@ -1,0 +1,72 @@
+<% layout('layouts/boilerplate') -%>
+<% block('head').append('<link rel="stylesheet" href="/css/auth.css">') %>
+
+<section class="auth-page">
+    <div class="auth-card">
+        <a class="logo" href="/"><i class="fa-solid fa-clapperboard"></i><span>Cine<b>Spot</b></span></a>
+        <h1 id="authTitle">Welcome back</h1>
+        <p class="sub" id="authSub">Sign in to book tickets and manage your bookings.</p>
+        <div class="tabs" role="tablist">
+            <button class="tab active" data-tab="signin" type="button">Sign In</button>
+            <button class="tab" data-tab="signup" type="button">Sign Up</button>
+        </div>
+        <div style="height:20px"></div>
+        <div class="alert" id="authAlert" hidden></div>
+        <form id="signinForm" novalidate>
+            <div class="field">
+                <label for="siEmail">Email</label>
+                <input id="siEmail" name="email" type="email" placeholder="you@example.com">
+                <small class="error-msg"></small>
+            </div>
+            <div class="field">
+                <label for="siPassword">Password</label>
+                <div class="pw-wrap">
+                    <input id="siPassword" name="password" type="password" placeholder="••••••••" autocomplete="off">
+                    <button type="button" class="pw-toggle" data-target="siPassword" aria-label="Show password"><i class="fa-regular fa-eye"></i></button>
+                </div>
+                <small class="error-msg"></small>
+            </div>
+            <button class="btn btn-primary btn-block btn-lg" type="submit">Sign In</button>
+        </form>
+        <form id="signupForm" novalidate hidden>
+            <div class="field">
+                <label for="suName">Full name</label>
+                <input id="suName" name="name" type="text" placeholder="Your name">
+                <small class="error-msg"></small>
+            </div>
+            <div class="field">
+                <label for="suEmail">Email</label>
+                <input id="suEmail" name="email" type="email" placeholder="you@example.com">
+                <small class="error-msg"></small>
+            </div>
+            <div class="field">
+                <label for="suPhone">Phone number</label>
+                <input id="suPhone" name="phone" type="tel" placeholder="10-digit mobile number">
+                <small class="error-msg"></small>
+            </div>
+            <div class="field">
+                <label for="suPassword">Password</label>
+                <div class="pw-wrap">
+                    <input id="suPassword" name="password" type="password" placeholder="Min 6 chars, letters &amp; numbers" autocomplete="off">
+                    <button type="button" class="pw-toggle" data-target="suPassword" aria-label="Show password"><i class="fa-regular fa-eye"></i></button>
+                </div>
+                <small class="error-msg"></small>
+            </div>
+            <div class="field">
+                <label for="suConfirm">Confirm password</label>
+                <div class="pw-wrap">
+                    <input id="suConfirm" name="confirm" type="password" placeholder="••••••••" autocomplete="off">
+                    <button type="button" class="pw-toggle" data-target="suConfirm" aria-label="Show password"><i class="fa-regular fa-eye"></i></button>
+                </div>
+                <small class="error-msg"></small>
+            </div>
+            <button class="btn btn-primary btn-block btn-lg" type="submit">Create Account</button>
+        </form>
+        <div class="demo-note">
+            Demo account: <b>demo@cinespot.com</b> / <b>Demo@123</b><br>
+            <button class="btn btn-outline btn-sm" id="fillDemo" type="button">Use demo account</button>
+        </div>
+    </div>
+</section>
+
+<% block('scripts').append('<script src="/js/auth.js"></script>') %>

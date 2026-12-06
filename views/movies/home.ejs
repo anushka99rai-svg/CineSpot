@@ -1,0 +1,82 @@
+<% layout('layouts/boilerplate') -%>
+
+<section class="hero">
+    <div class="container hero-grid">
+        <div class="hero-copy">
+            <span class="eyebrow">Book · Watch · Enjoy</span>
+            <h1>Your Next Movie Experience <span>Starts Here</span></h1>
+            <p>Discover the latest films, choose your theatre and seats, and get your digital ticket in under a minute — all in one place.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary btn-lg" href="/movies">Explore Movies</a>
+                <a class="btn btn-outline btn-lg" href="#now-showing">Now Showing</a>
+            </div>
+            <div class="hero-stats">
+                <div><strong id="statMovies"><%= stats.movies %></strong><span>Movies</span></div>
+                <div><strong id="statTheatres"><%= stats.theatres %></strong><span>Theatres</span></div>
+                <div><strong id="statLang"><%= stats.languages %></strong><span>Languages</span></div>
+            </div>
+        </div>
+        <div class="hero-featured" id="heroFeatured"></div>
+    </div>
+</section>
+
+<section class="section" id="now-showing">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <span class="eyebrow">In cinemas</span>
+                <h2>Now Showing</h2>
+                <p>Book tickets for movies playing today.</p>
+            </div>
+            <a class="btn btn-outline" href="/movies?status=Now%20Showing">Explore More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="movie-grid" id="nowShowingGrid"></div>
+    </div>
+</section>
+
+<section class="section alt" id="coming-soon">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <span class="eyebrow">Releasing soon</span>
+                <h2>Coming Soon</h2>
+                <p>Booking opens when these movies release.</p>
+            </div>
+        </div>
+        <div class="movie-grid" id="comingSoonGrid"></div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <span class="eyebrow">Why us</span>
+                <h2>Why Choose CineSpot</h2>
+            </div>
+        </div>
+        <div class="feature-grid">
+            <div class="feature"><i class="fa-solid fa-couch"></i><h3>Pick Your Perfect Seat</h3><p>An interactive seat map with live availability and clear pricing.</p></div>
+            <div class="feature"><i class="fa-solid fa-bolt"></i><h3>Fast Checkout</h3><p>UPI, card or net banking — book in under a minute.</p></div>
+            <div class="feature"><i class="fa-solid fa-ticket"></i><h3>Instant Digital Tickets</h3><p>Your ticket with a QR code is ready right after payment.</p></div>
+            <div class="feature"><i class="fa-solid fa-building"></i><h3>Top Theatres</h3><p>Choose from multiple cinemas, dates and showtimes.</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="section alt">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <span class="eyebrow">Simple</span>
+                <h2>How It Works</h2>
+            </div>
+        </div>
+        <div class="feature-grid">
+            <div class="feature"><div class="step-num">1</div><h3>Choose a Movie</h3><p>Browse, search and filter the catalogue.</p></div>
+            <div class="feature"><div class="step-num">2</div><h3>Select Theatre &amp; Time</h3><p>Pick your cinema, date and showtime.</p></div>
+            <div class="feature"><div class="step-num">3</div><h3>Pick Seats &amp; Pay</h3><p>Choose seats and complete a secure demo payment.</p></div>
+            <div class="feature"><div class="step-num">4</div><h3>Show Your Ticket</h3><p>Get your digital ticket and enjoy the show.</p></div>
+        </div>
+    </div>
+</section>

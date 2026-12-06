@@ -1,0 +1,50 @@
+<% layout('layouts/boilerplate') -%>
+<% block('head').append('<link rel="stylesheet" href="/css/catalogue.css">') %>
+
+<div class="page-banner">
+    <div class="container">
+        <span class="eyebrow">Catalogue</span>
+        <h1>All Movies</h1>
+        <p>Search, filter and sort to find your next watch.</p>
+    </div>
+</div>
+
+<div class="container">
+    <div class="filter-bar">
+        <div class="field search-field">
+            <label for="searchInput">Search</label>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input id="searchInput" type="search" placeholder="Search by movie name…">
+        </div>
+        <div class="field"><label for="genreFilter">Genre</label><select id="genreFilter"></select></div>
+        <div class="field"><label for="languageFilter">Language</label><select id="languageFilter"></select></div>
+        <div class="field">
+            <label for="statusFilter">Status</label>
+            <select id="statusFilter">
+                <option value="">All</option>
+                <option>Now Showing</option>
+                <option>Coming Soon</option>
+            </select>
+        </div>
+        <div class="field">
+            <label for="sortSelect">Sort by</label>
+            <select id="sortSelect">
+                <option value="">Default</option>
+                <option value="rating-desc">Rating: High to Low</option>
+                <option value="rating-asc">Rating: Low to High</option>
+                <option value="date-desc">Release: Newest</option>
+                <option value="date-asc">Release: Oldest</option>
+                <option value="name">Name: A–Z</option>
+            </select>
+        </div>
+        <button class="btn btn-outline" id="clearFilters" type="button">Clear Filters</button>
+    </div>
+    <div class="result-row"><span id="resultCount"></span></div>
+    <div class="movie-grid" id="movieGrid"></div>
+    <div class="load-more-wrap" id="loadMoreWrap" hidden>
+        <button class="btn btn-outline btn-lg" id="loadMore">Load More</button>
+    </div>
+</div>
+<div style="height:50px"></div>
+
+<% block('scripts').append('<script src="/js/movies-catalogue.js"></script>') %>

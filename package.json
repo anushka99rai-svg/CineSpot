@@ -1,0 +1,21 @@
+{
+  "name": "cinespot",
+  "version": "1.0.0",
+  "description": "A movie ticket booking platform",
+  "license": "ISC",
+  "author": "Anushka Rai",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "seed": "node init/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "ejs-mate": "^4.0.0",
+    "express": "^5.3.0",
+    "method-override": "^3.0.0",
+    "mongoose": "^9.12.1"
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="gBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#152524"/>
+      <stop offset="100%" stop-color="#090d0e"/>
+    </linearGradient>
+    <radialGradient id="gGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#3cb896" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#090d0e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090d0e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#090d0e" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#gBg)"/>
+  <rect x="16" y="16" width="368" height="568" rx="12" fill="none" stroke="#7de2c4" stroke-opacity="0.22" stroke-width="1.5"/>
+  
+            <circle cx="200" cy="220" r="125" fill="url(#gGlow)" opacity="0.4"/>
+            <ellipse cx="200" cy="215" rx="66" ry="86" fill="none" stroke="#7de2c4" stroke-width="2" opacity="0.8"/>
+            <ellipse cx="200" cy="215" rx="54" ry="72" fill="#0d1717" opacity="0.75"/>
+            <path d="M150 285 Q200 325 250 285 L270 355 L130 355 Z" fill="none" stroke="#7de2c4" stroke-width="1.6" opacity="0.7"/>
+            <circle cx="177" cy="202" r="7" fill="#7de2c4" opacity="0.9"/>
+            <circle cx="223" cy="202" r="7" fill="#7de2c4" opacity="0.9"/>
+            <path d="M165 165 L185 182 M235 165 L215 182 M200 135 L200 165 M175 245 Q200 258 225 245" stroke="#7de2c4" stroke-width="1.4" opacity="0.65" fill="none"/>
+            <circle cx="200" cy="215" r="110" fill="none" stroke="#7de2c4" stroke-width="0.7" stroke-dasharray="4 6" opacity="0.45"/>
+        
+  <rect x="0" y="340" width="400" height="260" fill="url(#gFade)"/>
+  <text x="200" y="408" text-anchor="middle" fill="#7de2c4" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="11" letter-spacing="3">SCI-FI · THRILLER · 2015</text>
+  <text x="200" y="468" text-anchor="middle" fill="#f2f6f4" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="34" letter-spacing="2">EX MACHINA</text>
+  <line x1="145" y1="514" x2="255" y2="514" stroke="#7de2c4" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="200" y="538" text-anchor="middle" fill="#a8b8b0" font-family="Poppins, Arial, sans-serif" font-weight="500" font-size="11" letter-spacing="2.2">A FILM BY ALEX GARLAND</text>
+</svg>

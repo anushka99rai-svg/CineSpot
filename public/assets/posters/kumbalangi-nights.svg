@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="gBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f2c33"/>
+      <stop offset="100%" stop-color="#071317"/>
+    </linearGradient>
+    <radialGradient id="gGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#2e9db5" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#071317" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071317" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#071317" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#gBg)"/>
+  <rect x="16" y="16" width="368" height="568" rx="12" fill="none" stroke="#66d2e0" stroke-opacity="0.22" stroke-width="1.5"/>
+  
+            <circle cx="275" cy="145" r="24" fill="#f3d893" opacity="0.9"/>
+            <circle cx="275" cy="145" r="55" fill="#f3d893" opacity="0.16"/>
+            <path d="M40 275 Q200 258 360 275 L360 365 L40 365 Z" fill="#07222b"/>
+            <path d="M60 302 Q130 292 200 302 T340 302" fill="none" stroke="#66d2e0" stroke-width="2" opacity="0.7"/>
+            <path d="M85 322 Q155 314 225 322 T325 322" fill="none" stroke="#66d2e0" stroke-width="1.6" opacity="0.5"/>
+            <path d="M125 268 Q200 294 275 268 L255 282 Q200 298 145 282 Z" fill="#040b0e"/>
+            <circle cx="195" cy="246" r="9" fill="#040b0e"/>
+            <path d="M186 256 L204 256 L207 276 L183 276 Z" fill="#040b0e"/>
+            <rect x="65" y="232" width="46" height="36" fill="#081418"/>
+            <polygon points="58,234 88,212 118,234" fill="#081418"/>
+            <rect x="83" y="244" width="10" height="12" fill="#f3c669"/>
+        
+  <rect x="0" y="340" width="400" height="260" fill="url(#gFade)"/>
+  <text x="200" y="408" text-anchor="middle" fill="#66d2e0" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="11" letter-spacing="3">DRAMA · ROMANCE · 2019</text>
+  <text x="200" y="450" text-anchor="middle" fill="#f2f6f4" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="28" letter-spacing="2">KUMBALANGI</text><text x="200" y="484" text-anchor="middle" fill="#f2f6f4" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="28" letter-spacing="2">NIGHTS</text>
+  <line x1="145" y1="514" x2="255" y2="514" stroke="#66d2e0" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="200" y="538" text-anchor="middle" fill="#a8b8b0" font-family="Poppins, Arial, sans-serif" font-weight="500" font-size="11" letter-spacing="2.2">A FILM BY MADHU C. NARAYANAN</text>
+</svg>

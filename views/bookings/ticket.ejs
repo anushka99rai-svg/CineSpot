@@ -1,0 +1,13 @@
+<% layout('layouts/boilerplate') -%>
+<% block('head').append('<link rel="stylesheet" href="/css/booking-flow.css">') %>
+
+<div class="container ticket-page">
+    <div id="ticketRoot"></div>
+    <div class="ticket-actions" id="ticketActions" hidden>
+        <button class="btn btn-primary" id="printBtn"><i class="fa-solid fa-print"></i> Print Ticket</button>
+        <a class="btn btn-outline" href="/bookings"><i class="fa-solid fa-ticket"></i> View My Bookings</a>
+        <a class="btn" href="/"><i class="fa-solid fa-house"></i> Back to Home</a>
+    </div>
+</div>
+
+<% block('scripts').append('<script src="/js/ticket.js"></script>') %>

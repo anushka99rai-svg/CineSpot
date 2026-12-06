@@ -1,0 +1,36 @@
+<% layout('layouts/boilerplate') -%>
+<% block('head').append('<link rel="stylesheet" href="/css/booking-flow.css">') %>
+
+<div class="container">
+    <ol class="steps">
+        <li class="done"><span>1</span>Movie</li>
+        <li class="done"><span>2</span>Show</li>
+        <li class="current"><span>3</span>Seats</li>
+        <li class=""><span>4</span>Payment</li>
+        <li class=""><span>5</span>Ticket</li>
+    </ol>
+    <div id="flowError"></div>
+    <div class="flow-layout" id="flowLayout">
+        <div class="flow-main">
+            <div class="flow-card">
+                <h2><i class="fa-solid fa-couch"></i> Select Your Seats</h2>
+                <div class="screen">Screen this way</div>
+                <div class="seat-map" id="seatMap"></div>
+                <div class="legend">
+                    <span><i class="premium"></i>Premium</span>
+                    <span><i class="standard"></i>Standard</span>
+                    <span><i class="economy"></i>Economy</span>
+                    <span><i class="sel"></i>Selected</span>
+                    <span><i class="bk"></i>Booked</span>
+                </div>
+            </div>
+        </div>
+        <aside class="summary-box">
+            <h2>Your Selection</h2>
+            <div id="summaryBox"></div>
+            <button class="btn btn-primary btn-block" id="continueBtn" disabled>Proceed to Payment <i class="fa-solid fa-arrow-right"></i></button>
+        </aside>
+    </div>
+</div>
+
+<% block('scripts').append('<script src="/js/seats.js"></script>') %>

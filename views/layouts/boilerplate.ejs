@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title><%= title || 'CineSpot' %></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/components.css">
+    <%- block('head') %>
+    <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body data-nav="<%= nav || '' %>" data-page="<%= page || '' %>" class="<%= page === 'admin' ? 'admin-body' : '' %>">
+    <% if (page !== 'auth' && page !== 'admin') { %>
+        <%- include('../includes/navbar.ejs') %>
+        <main>
+            <%- body %>
+        </main>
+        <%- include('../includes/footer.ejs') %>
+    <% } else { %>
+        <%- body %>
+    <% } %>
+    <script>
+        window.__CINESPOT_USER__ = <%- JSON.stringify(currUser || null) %>;
+        window.__CINESPOT_ADMIN__ = <%- JSON.stringify(Boolean(isAdmin)) %>;
+    </script>
+    <script src="/js/api.js"></script>
+    <script src="/js/main.js"></script>
+    <%- block('scripts') %>
+</body>
+</html>

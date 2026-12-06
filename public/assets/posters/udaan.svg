@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="gBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2d42"/>
+      <stop offset="100%" stop-color="#0b111b"/>
+    </linearGradient>
+    <radialGradient id="gGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#4d86b8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0b111b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b111b" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b111b" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#gBg)"/>
+  <rect x="16" y="16" width="368" height="568" rx="12" fill="none" stroke="#f5ba67" stroke-opacity="0.22" stroke-width="1.5"/>
+  
+            <circle cx="200" cy="195" r="115" fill="url(#gGlow)" opacity="0.5"/>
+            <path d="M110 215 Q145 182 180 205 Q215 182 250 215" fill="none" stroke="#f5ba67" stroke-width="3" stroke-linecap="round"/>
+            <path d="M165 162 Q185 144 205 158 Q225 144 245 162" fill="none" stroke="#f5ba67" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+            <polygon points="150,260 250,232 204,290 192,268" fill="#f5ba67" opacity="0.9"/>
+            <path d="M40 318 L125 292 L175 318 L245 288 L360 322 L360 365 L40 365 Z" fill="#070b12"/>
+        
+  <rect x="0" y="340" width="400" height="260" fill="url(#gFade)"/>
+  <text x="200" y="408" text-anchor="middle" fill="#f5ba67" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="11" letter-spacing="3">DRAMA · 2010</text>
+  <text x="200" y="468" text-anchor="middle" fill="#f2f6f4" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="34" letter-spacing="2">UDAAN</text>
+  <line x1="145" y1="514" x2="255" y2="514" stroke="#f5ba67" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="200" y="538" text-anchor="middle" fill="#a8b8b0" font-family="Poppins, Arial, sans-serif" font-weight="500" font-size="11" letter-spacing="2.2">A FILM BY VIKRAMADITYA MOTWANE</text>
+</svg>
